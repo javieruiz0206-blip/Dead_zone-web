@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Dead Zone</title>
+  <meta name="description" content="Escríbenos para dudas, comentarios o reportes de errores de Dead Zone.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html"><img src="images/logo.svg" alt="">Dead Zone</a>
+      <nav aria-label="Principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="seccion primera">
+      <div class="contenedor">
+        <h1>Contacto</h1>
+        <p>¿Encontraste un error o tienes una idea para el juego? Cuéntanos. Los campos con <span class="obl">*</span> son obligatorios.</p>
+        <div id="exito" class="exito" role="status" tabindex="-1" hidden>
+          <strong>Mensaje enviado.</strong> Gracias, <span id="exito-nombre"></span>. Te responderemos al correo indicado.
+        </div>
+        <form id="form-contacto" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre <span class="obl">*</span></label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" aria-describedby="err-nombre">
+            <p class="error" id="err-nombre"></p>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico <span class="obl">*</span></label>
+            <input type="email" id="correo" name="correo" autocomplete="email" aria-describedby="err-correo">
+            <p class="error" id="err-correo"></p>
+          </div>
+          <div class="campo">
+            <label for="asunto">Asunto <span class="obl">*</span></label>
+            <input type="text" id="asunto" name="asunto" aria-describedby="err-asunto">
+            <p class="error" id="err-asunto"></p>
+          </div>
+          <div class="campo">
+            <label for="mensaje">Mensaje <span class="obl">*</span></label>
+            <textarea id="mensaje" name="mensaje" maxlength="500" aria-describedby="err-mensaje"></textarea>
+            <p class="contador"><span id="cuenta">0</span>/500</p>
+            <p class="error" id="err-mensaje"></p>
+          </div>
+          <button class="boton" type="submit">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor"><p>© <span id="anio">2026</span> Dead Zone · Proyecto de Desarrollo Web · TSU en Desarrollo y Gestión de Software</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

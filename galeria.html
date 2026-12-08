@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería | Dead Zone</title>
+  <meta name="description" content="Capturas, escenarios y personajes de Dead Zone.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html"><img src="images/logo.svg" alt="">Dead Zone</a>
+      <nav aria-label="Principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="galeria.html" aria-current="page">Galería</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="seccion primera">
+      <div class="contenedor">
+        <h1>Galería</h1>
+        <p>Capturas de pantalla, escenarios y personajes del juego. Toca una imagen para verla más grande.</p>
+        <ul class="galeria">
+          <li><figure><button type="button" data-ampliar><img src="images/titulo.png" alt="Pantalla de título con el lema Sobrevive y el nombre Dead Zone en letras rojas" loading="lazy"></button>
+            <figcaption><strong>Pantalla de título</strong>Lema y nombre del juego al iniciar.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/zombi-normal.png" alt="Zombi normal dentro de un círculo verde con el texto Normal" loading="lazy"></button>
+            <figcaption><strong>Zombi normal</strong>El primero en llegar. Nunca viene solo.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/zombi-rapido.png" alt="Zombi rápido dentro de un círculo amarillo con el texto Rápido" loading="lazy"></button>
+            <figcaption><strong>Zombi rápido</strong>No hay tiempo para pensar.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/zombi-tanque.png" alt="Zombi tanque dentro de un círculo azul con el texto Tanque" loading="lazy"></button>
+            <figcaption><strong>Zombi tanque</strong>Aguanta todo. Cuesta derribarlo.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/jefe-final.png" alt="Jefe final: criatura morada con púas y ojos rojos vista desde arriba" loading="lazy"></button>
+            <figcaption><strong>Jefe final</strong>El enemigo más grande del juego y el reto más difícil.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/arma-metralleta.png" alt="Icono de la metralleta con la letra M en un círculo azul" loading="lazy"></button>
+            <figcaption><strong>Arma: metralleta</strong>Ráfaga continua. Limpia la oleada.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/arma-escopeta.png" alt="Icono de la escopeta con la letra E en un círculo amarillo" loading="lazy"></button>
+            <figcaption><strong>Arma: escopeta</strong>Cada disparo cuenta.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/item-botiquin.png" alt="Icono del botiquín con una cruz blanca en un círculo rojo" loading="lazy"></button>
+            <figcaption><strong>Ítem: botiquín</strong>Un respiro entre la locura.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/personajes.svg" alt="Sobreviviente y tres zombis en fila" loading="lazy"></button>
+            <figcaption><strong>Personajes</strong>El sobreviviente y los zombis que lo persiguen.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/ranking.svg" alt="Tabla con cinco jugadores y sus puntajes" loading="lazy"></button>
+            <figcaption><strong>Ranking global</strong>Los mejores puntajes de todos los jugadores.</figcaption></figure></li>
+          <li><figure><button type="button" data-ampliar><img src="images/resultados.svg" alt="Pantalla de fin de partida con oleada alcanzada y puntos" loading="lazy"></button>
+            <figcaption><strong>Resultados</strong>Resumen de la partida al terminar.</figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+    <dialog id="visor" aria-label="Imagen ampliada">
+      <img id="visor-img" src="" alt="">
+      <p id="visor-texto"></p>
+      <button class="boton" type="button" id="visor-cerrar">Cerrar</button>
+    </dialog>
+  </main>
+  <footer class="pie">
+    <div class="contenedor"><p>© <span id="anio">2026</span> Dead Zone · Proyecto de Desarrollo Web · TSU en Desarrollo y Gestión de Software</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
